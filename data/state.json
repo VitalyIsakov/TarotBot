@@ -29,10 +29,11 @@
     "close": 82.19,
     "date": "2026-11-26"
    }
-  }
+  },
+  "scored": true
  },
- "hits": 47,
- "total": 114,
+ "hits": 49,
+ "total": 117,
  "history": [
   {
    "day": "2026-10-05",
@@ -1450,7 +1451,45 @@
      "to": "2026-11-26"
     }
    }
+  },
+  {
+   "day": "2026-11-27",
+   "results": {
+    "IMOEX": {
+     "card": "Тройка Пентаклей",
+     "reversed": false,
+     "image": "pentacles_03.jpg",
+     "direction": 1,
+     "chg": 1.423,
+     "hit": true,
+     "pred_day": "2026-11-27",
+     "from": "2026-11-26",
+     "to": "2026-11-27"
+    },
+    "RGBI": {
+     "card": "Двойка Мечей",
+     "reversed": false,
+     "image": "swords_02.jpg",
+     "direction": 1,
+     "chg": 0.306,
+     "hit": true,
+     "pred_day": "2026-11-27",
+     "from": "2026-11-26",
+     "to": "2026-11-27"
+    },
+    "USDRUB": {
+     "card": "Восьмёрка Мечей",
+     "reversed": false,
+     "image": "swords_08.jpg",
+     "direction": -1,
+     "chg": 0.183,
+     "hit": false,
+     "pred_day": "2026-11-27",
+     "from": "2026-11-26",
+     "to": "2026-11-27"
+    }
+   }
   }
  ],
- "last_weekly": "2026-11-22"
+ "last_weekly": "2026-11-29"
 }
