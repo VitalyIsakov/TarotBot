@@ -1,38 +1,38 @@
 {
  "last": {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "picks": {
    "IMOEX": {
-    "card": "Шестёрка Кубков",
+    "card": "Пятёрка Жезлов",
     "reversed": false,
     "polarity": 1,
     "basis": "card",
-    "image": "cups_06.jpg",
-    "close": 2364.93,
-    "date": "2026-11-27"
+    "image": "wands_05.jpg",
+    "close": 2338.81,
+    "date": "2026-11-30"
    },
    "RGBI": {
-    "card": "Влюблённые",
+    "card": "Рыцарь Пентаклей",
     "reversed": false,
     "polarity": 1,
-    "basis": "inertia",
-    "image": "major_06.jpg",
-    "close": 111.35,
-    "date": "2026-11-27"
+    "basis": "card",
+    "image": "pentacles_12.jpg",
+    "close": 111.24,
+    "date": "2026-11-30"
    },
    "USDRUB": {
-    "card": "Император",
+    "card": "Рыцарь Мечей",
     "reversed": false,
     "polarity": 1,
-    "basis": "inertia",
-    "image": "major_04.jpg",
-    "close": 82.34,
-    "date": "2026-11-27"
+    "basis": "card",
+    "image": "swords_12.jpg",
+    "close": 82.69,
+    "date": "2026-11-30"
    }
   }
  },
- "hits": 49,
- "total": 117,
+ "hits": 50,
+ "total": 120,
  "history": [
   {
    "day": "2026-10-05",
@@ -1486,6 +1486,44 @@
      "pred_day": "2026-11-27",
      "from": "2026-11-26",
      "to": "2026-11-27"
+    }
+   }
+  },
+  {
+   "day": "2026-11-30",
+   "results": {
+    "IMOEX": {
+     "card": "Шестёрка Кубков",
+     "reversed": false,
+     "image": "cups_06.jpg",
+     "direction": 1,
+     "chg": -1.104,
+     "hit": false,
+     "pred_day": "2026-11-30",
+     "from": "2026-11-27",
+     "to": "2026-11-30"
+    },
+    "RGBI": {
+     "card": "Влюблённые",
+     "reversed": false,
+     "image": "major_06.jpg",
+     "direction": 1,
+     "chg": -0.099,
+     "hit": false,
+     "pred_day": "2026-11-30",
+     "from": "2026-11-27",
+     "to": "2026-11-30"
+    },
+    "USDRUB": {
+     "card": "Император",
+     "reversed": false,
+     "image": "major_04.jpg",
+     "direction": 1,
+     "chg": 0.425,
+     "hit": true,
+     "pred_day": "2026-11-30",
+     "from": "2026-11-27",
+     "to": "2026-11-30"
     }
    }
   }
