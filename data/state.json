@@ -1,36 +1,35 @@
 {
  "last": {
-  "day": "2026-12-04",
+  "day": "2026-12-07",
   "picks": {
    "IMOEX": {
-    "card": "Восьмёрка Мечей",
-    "reversed": false,
-    "polarity": -1,
-    "basis": "card",
-    "image": "swords_08.jpg",
-    "close": 2303.04,
-    "date": "2026-12-03"
-   },
-   "RGBI": {
-    "card": "Четвёрка Мечей",
-    "reversed": false,
-    "polarity": -1,
-    "basis": "inertia",
-    "image": "swords_04.jpg",
-    "close": 110.84,
-    "date": "2026-12-03"
-   },
-   "USDRUB": {
-    "card": "Девятка Кубков",
+    "card": "Император",
     "reversed": false,
     "polarity": 1,
     "basis": "card",
-    "image": "cups_09.jpg",
-    "close": 82.9,
-    "date": "2026-12-03"
+    "image": "major_04.jpg",
+    "close": 2269.81,
+    "date": "2026-12-04"
+   },
+   "RGBI": {
+    "card": "Тройка Пентаклей",
+    "reversed": false,
+    "polarity": 1,
+    "basis": "card",
+    "image": "pentacles_03.jpg",
+    "close": 110.4,
+    "date": "2026-12-04"
+   },
+   "USDRUB": {
+    "card": "Повешенный",
+    "reversed": false,
+    "polarity": 1,
+    "basis": "inertia",
+    "image": "major_12.jpg",
+    "close": 83.07,
+    "date": "2026-12-04"
    }
-  },
-  "scored": true
+  }
  },
  "hits": 55,
  "total": 132,
