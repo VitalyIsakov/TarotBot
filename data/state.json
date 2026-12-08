@@ -1,38 +1,38 @@
 {
  "last": {
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "picks": {
    "IMOEX": {
-    "card": "Император",
+    "card": "Умеренность",
     "reversed": false,
     "polarity": 1,
     "basis": "card",
-    "image": "major_04.jpg",
-    "close": 2269.81,
-    "date": "2026-12-04"
+    "image": "major_14.jpg",
+    "close": 2248.89,
+    "date": "2026-12-07"
    },
    "RGBI": {
-    "card": "Тройка Пентаклей",
+    "card": "Дьявол",
     "reversed": false,
-    "polarity": 1,
+    "polarity": -1,
     "basis": "card",
-    "image": "pentacles_03.jpg",
-    "close": 110.4,
-    "date": "2026-12-04"
+    "image": "major_15.jpg",
+    "close": 110.18,
+    "date": "2026-12-07"
    },
    "USDRUB": {
-    "card": "Повешенный",
+    "card": "Двойка Мечей",
     "reversed": false,
     "polarity": 1,
     "basis": "inertia",
-    "image": "major_12.jpg",
-    "close": 83.07,
-    "date": "2026-12-04"
+    "image": "swords_02.jpg",
+    "close": 83.38,
+    "date": "2026-12-07"
    }
   }
  },
- "hits": 55,
- "total": 132,
+ "hits": 56,
+ "total": 135,
  "history": [
   {
    "day": "2026-10-05",
@@ -1676,6 +1676,44 @@
      "pred_day": "2026-12-04",
      "from": "2026-12-03",
      "to": "2026-12-04"
+    }
+   }
+  },
+  {
+   "day": "2026-12-07",
+   "results": {
+    "IMOEX": {
+     "card": "Император",
+     "reversed": false,
+     "image": "major_04.jpg",
+     "direction": 1,
+     "chg": -0.922,
+     "hit": false,
+     "pred_day": "2026-12-07",
+     "from": "2026-12-04",
+     "to": "2026-12-07"
+    },
+    "RGBI": {
+     "card": "Тройка Пентаклей",
+     "reversed": false,
+     "image": "pentacles_03.jpg",
+     "direction": 1,
+     "chg": -0.199,
+     "hit": false,
+     "pred_day": "2026-12-07",
+     "from": "2026-12-04",
+     "to": "2026-12-07"
+    },
+    "USDRUB": {
+     "card": "Повешенный",
+     "reversed": false,
+     "image": "major_12.jpg",
+     "direction": 1,
+     "chg": 0.373,
+     "hit": true,
+     "pred_day": "2026-12-07",
+     "from": "2026-12-04",
+     "to": "2026-12-07"
     }
    }
   }
