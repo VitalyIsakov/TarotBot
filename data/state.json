@@ -1,38 +1,38 @@
 {
  "last": {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "picks": {
    "IMOEX": {
-    "card": "Умеренность",
+    "card": "Шестёрка Кубков",
     "reversed": false,
     "polarity": 1,
     "basis": "card",
-    "image": "major_14.jpg",
-    "close": 2248.89,
-    "date": "2026-12-07"
+    "image": "cups_06.jpg",
+    "close": 2249.84,
+    "date": "2026-12-08"
    },
    "RGBI": {
-    "card": "Дьявол",
-    "reversed": false,
-    "polarity": -1,
-    "basis": "card",
-    "image": "major_15.jpg",
-    "close": 110.18,
-    "date": "2026-12-07"
-   },
-   "USDRUB": {
-    "card": "Двойка Мечей",
+    "card": "Десятка Кубков",
     "reversed": false,
     "polarity": 1,
-    "basis": "inertia",
-    "image": "swords_02.jpg",
-    "close": 83.38,
-    "date": "2026-12-07"
+    "basis": "card",
+    "image": "cups_10.jpg",
+    "close": 109.72,
+    "date": "2026-12-08"
+   },
+   "USDRUB": {
+    "card": "Четвёрка Жезлов",
+    "reversed": false,
+    "polarity": 1,
+    "basis": "card",
+    "image": "wands_04.jpg",
+    "close": 83.05,
+    "date": "2026-12-08"
    }
   }
  },
- "hits": 56,
- "total": 135,
+ "hits": 58,
+ "total": 138,
  "history": [
   {
    "day": "2026-10-05",
@@ -1714,6 +1714,44 @@
      "pred_day": "2026-12-07",
      "from": "2026-12-04",
      "to": "2026-12-07"
+    }
+   }
+  },
+  {
+   "day": "2026-12-08",
+   "results": {
+    "IMOEX": {
+     "card": "Умеренность",
+     "reversed": false,
+     "image": "major_14.jpg",
+     "direction": 1,
+     "chg": 0.042,
+     "hit": true,
+     "pred_day": "2026-12-08",
+     "from": "2026-12-07",
+     "to": "2026-12-08"
+    },
+    "RGBI": {
+     "card": "Дьявол",
+     "reversed": false,
+     "image": "major_15.jpg",
+     "direction": -1,
+     "chg": -0.417,
+     "hit": true,
+     "pred_day": "2026-12-08",
+     "from": "2026-12-07",
+     "to": "2026-12-08"
+    },
+    "USDRUB": {
+     "card": "Двойка Мечей",
+     "reversed": false,
+     "image": "swords_02.jpg",
+     "direction": 1,
+     "chg": -0.396,
+     "hit": false,
+     "pred_day": "2026-12-08",
+     "from": "2026-12-07",
+     "to": "2026-12-08"
     }
    }
   }
