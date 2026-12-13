@@ -1,36 +1,35 @@
 {
  "last": {
-  "day": "2026-12-11",
+  "day": "2026-12-14",
   "picks": {
    "IMOEX": {
-    "card": "Тройка Мечей",
-    "reversed": false,
-    "polarity": -1,
-    "basis": "card",
-    "image": "swords_03.jpg",
-    "close": 2243.27,
-    "date": "2026-12-10"
-   },
-   "RGBI": {
-    "card": "Тройка Кубков",
+    "card": "Умеренность",
     "reversed": false,
     "polarity": 1,
     "basis": "card",
-    "image": "cups_03.jpg",
-    "close": 109.94,
-    "date": "2026-12-10"
+    "image": "major_14.jpg",
+    "close": 2219.72,
+    "date": "2026-12-11"
+   },
+   "RGBI": {
+    "card": "Верховная Жрица",
+    "reversed": false,
+    "polarity": 1,
+    "basis": "card",
+    "image": "major_02.jpg",
+    "close": 109.82,
+    "date": "2026-12-11"
    },
    "USDRUB": {
-    "card": "Сила",
+    "card": "Шут",
     "reversed": false,
     "polarity": 1,
     "basis": "inertia",
-    "image": "major_08.jpg",
-    "close": 82.65,
-    "date": "2026-12-10"
+    "image": "major_00.jpg",
+    "close": 83.06,
+    "date": "2026-12-11"
    }
-  },
-  "scored": true
+  }
  },
  "hits": 61,
  "total": 147,
