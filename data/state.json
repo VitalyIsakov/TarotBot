@@ -29,10 +29,11 @@
     "close": 82.65,
     "date": "2026-12-10"
    }
-  }
+  },
+  "scored": true
  },
- "hits": 59,
- "total": 144,
+ "hits": 61,
+ "total": 147,
  "history": [
   {
    "day": "2026-10-05",
@@ -1830,7 +1831,45 @@
      "to": "2026-12-10"
     }
    }
+  },
+  {
+   "day": "2026-12-11",
+   "results": {
+    "IMOEX": {
+     "card": "Тройка Мечей",
+     "reversed": false,
+     "image": "swords_03.jpg",
+     "direction": -1,
+     "chg": -1.05,
+     "hit": true,
+     "pred_day": "2026-12-11",
+     "from": "2026-12-10",
+     "to": "2026-12-11"
+    },
+    "RGBI": {
+     "card": "Тройка Кубков",
+     "reversed": false,
+     "image": "cups_03.jpg",
+     "direction": 1,
+     "chg": -0.109,
+     "hit": false,
+     "pred_day": "2026-12-11",
+     "from": "2026-12-10",
+     "to": "2026-12-11"
+    },
+    "USDRUB": {
+     "card": "Сила",
+     "reversed": false,
+     "image": "major_08.jpg",
+     "direction": 1,
+     "chg": 0.496,
+     "hit": true,
+     "pred_day": "2026-12-11",
+     "from": "2026-12-10",
+     "to": "2026-12-11"
+    }
+   }
   }
  ],
- "last_weekly": "2026-12-06"
+ "last_weekly": "2026-12-13"
 }
