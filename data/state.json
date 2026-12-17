@@ -1,38 +1,38 @@
 {
  "last": {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "picks": {
    "IMOEX": {
-    "card": "Тройка Кубков",
+    "card": "Шестёрка Мечей",
     "reversed": false,
-    "polarity": 1,
-    "basis": "card",
-    "image": "cups_03.jpg",
-    "close": 2220.17,
-    "date": "2026-12-15"
+    "polarity": -1,
+    "basis": "reversal",
+    "image": "swords_06.jpg",
+    "close": 2227.82,
+    "date": "2026-12-16"
    },
    "RGBI": {
-    "card": "Семёрка Пентаклей",
+    "card": "Маг",
     "reversed": false,
     "polarity": -1,
     "basis": "inertia",
-    "image": "pentacles_07.jpg",
-    "close": 109.44,
-    "date": "2026-12-15"
+    "image": "major_01.jpg",
+    "close": 109.31,
+    "date": "2026-12-16"
    },
    "USDRUB": {
-    "card": "Тройка Мечей",
+    "card": "Колесница",
     "reversed": false,
     "polarity": 1,
-    "basis": "card",
-    "image": "swords_03.jpg",
-    "close": 83.46,
-    "date": "2026-12-15"
+    "basis": "inertia",
+    "image": "major_07.jpg",
+    "close": 83.86,
+    "date": "2026-12-16"
    }
   }
  },
- "hits": 66,
- "total": 153,
+ "hits": 69,
+ "total": 156,
  "history": [
   {
    "day": "2026-10-05",
@@ -1942,6 +1942,44 @@
      "pred_day": "2026-12-15",
      "from": "2026-12-14",
      "to": "2026-12-15"
+    }
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "results": {
+    "IMOEX": {
+     "card": "Тройка Кубков",
+     "reversed": false,
+     "image": "cups_03.jpg",
+     "direction": 1,
+     "chg": 0.345,
+     "hit": true,
+     "pred_day": "2026-12-16",
+     "from": "2026-12-15",
+     "to": "2026-12-16"
+    },
+    "RGBI": {
+     "card": "Семёрка Пентаклей",
+     "reversed": false,
+     "image": "pentacles_07.jpg",
+     "direction": -1,
+     "chg": -0.119,
+     "hit": true,
+     "pred_day": "2026-12-16",
+     "from": "2026-12-15",
+     "to": "2026-12-16"
+    },
+    "USDRUB": {
+     "card": "Тройка Мечей",
+     "reversed": false,
+     "image": "swords_03.jpg",
+     "direction": 1,
+     "chg": 0.479,
+     "hit": true,
+     "pred_day": "2026-12-16",
+     "from": "2026-12-15",
+     "to": "2026-12-16"
     }
    }
   }
