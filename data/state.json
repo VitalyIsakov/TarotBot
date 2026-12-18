@@ -1,38 +1,38 @@
 {
  "last": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "picks": {
    "IMOEX": {
-    "card": "Шестёрка Мечей",
-    "reversed": false,
-    "polarity": -1,
-    "basis": "reversal",
-    "image": "swords_06.jpg",
-    "close": 2227.82,
-    "date": "2026-12-16"
-   },
-   "RGBI": {
-    "card": "Маг",
-    "reversed": false,
-    "polarity": -1,
-    "basis": "inertia",
-    "image": "major_01.jpg",
-    "close": 109.31,
-    "date": "2026-12-16"
-   },
-   "USDRUB": {
-    "card": "Колесница",
+    "card": "Император",
     "reversed": false,
     "polarity": 1,
-    "basis": "inertia",
-    "image": "major_07.jpg",
-    "close": 83.86,
-    "date": "2026-12-16"
+    "basis": "card",
+    "image": "major_04.jpg",
+    "close": 2196.08,
+    "date": "2026-12-17"
+   },
+   "RGBI": {
+    "card": "Колесо Фортуны",
+    "reversed": false,
+    "polarity": -1,
+    "basis": "coin",
+    "image": "major_10.jpg",
+    "close": 109.13,
+    "date": "2026-12-17"
+   },
+   "USDRUB": {
+    "card": "Королева Жезлов",
+    "reversed": false,
+    "polarity": 1,
+    "basis": "card",
+    "image": "wands_13.jpg",
+    "close": 83.53,
+    "date": "2026-12-17"
    }
   }
  },
- "hits": 69,
- "total": 156,
+ "hits": 71,
+ "total": 159,
  "history": [
   {
    "day": "2026-10-05",
@@ -1980,6 +1980,44 @@
      "pred_day": "2026-12-16",
      "from": "2026-12-15",
      "to": "2026-12-16"
+    }
+   }
+  },
+  {
+   "day": "2026-12-17",
+   "results": {
+    "IMOEX": {
+     "card": "Шестёрка Мечей",
+     "reversed": false,
+     "image": "swords_06.jpg",
+     "direction": -1,
+     "chg": -1.425,
+     "hit": true,
+     "pred_day": "2026-12-17",
+     "from": "2026-12-16",
+     "to": "2026-12-17"
+    },
+    "RGBI": {
+     "card": "Маг",
+     "reversed": false,
+     "image": "major_01.jpg",
+     "direction": -1,
+     "chg": -0.165,
+     "hit": true,
+     "pred_day": "2026-12-17",
+     "from": "2026-12-16",
+     "to": "2026-12-17"
+    },
+    "USDRUB": {
+     "card": "Колесница",
+     "reversed": false,
+     "image": "major_07.jpg",
+     "direction": 1,
+     "chg": -0.394,
+     "hit": false,
+     "pred_day": "2026-12-17",
+     "from": "2026-12-16",
+     "to": "2026-12-17"
     }
    }
   }
