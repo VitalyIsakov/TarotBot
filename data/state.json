@@ -29,10 +29,11 @@
     "close": 83.53,
     "date": "2026-12-17"
    }
-  }
+  },
+  "scored": true
  },
- "hits": 71,
- "total": 159,
+ "hits": 73,
+ "total": 162,
  "history": [
   {
    "day": "2026-10-05",
@@ -2020,7 +2021,45 @@
      "to": "2026-12-17"
     }
    }
+  },
+  {
+   "day": "2026-12-18",
+   "results": {
+    "IMOEX": {
+     "card": "Император",
+     "reversed": false,
+     "image": "major_04.jpg",
+     "direction": 1,
+     "chg": -0.913,
+     "hit": false,
+     "pred_day": "2026-12-18",
+     "from": "2026-12-17",
+     "to": "2026-12-18"
+    },
+    "RGBI": {
+     "card": "Колесо Фортуны",
+     "reversed": false,
+     "image": "major_10.jpg",
+     "direction": -1,
+     "chg": -0.669,
+     "hit": true,
+     "pred_day": "2026-12-18",
+     "from": "2026-12-17",
+     "to": "2026-12-18"
+    },
+    "USDRUB": {
+     "card": "Королева Жезлов",
+     "reversed": false,
+     "image": "wands_13.jpg",
+     "direction": 1,
+     "chg": 0.012,
+     "hit": true,
+     "pred_day": "2026-12-18",
+     "from": "2026-12-17",
+     "to": "2026-12-18"
+    }
+   }
   }
  ],
- "last_weekly": "2026-12-13"
+ "last_weekly": "2026-12-20"
 }
