@@ -1,36 +1,35 @@
 {
  "last": {
-  "day": "2026-12-18",
+  "day": "2026-12-21",
   "picks": {
    "IMOEX": {
-    "card": "Император",
-    "reversed": false,
-    "polarity": 1,
-    "basis": "card",
-    "image": "major_04.jpg",
-    "close": 2196.08,
-    "date": "2026-12-17"
-   },
-   "RGBI": {
-    "card": "Колесо Фортуны",
+    "card": "Маг",
     "reversed": false,
     "polarity": -1,
-    "basis": "coin",
-    "image": "major_10.jpg",
-    "close": 109.13,
-    "date": "2026-12-17"
+    "basis": "inertia",
+    "image": "major_01.jpg",
+    "close": 2176.04,
+    "date": "2026-12-18"
    },
-   "USDRUB": {
-    "card": "Королева Жезлов",
+   "RGBI": {
+    "card": "Тройка Пентаклей",
     "reversed": false,
     "polarity": 1,
     "basis": "card",
-    "image": "wands_13.jpg",
-    "close": 83.53,
-    "date": "2026-12-17"
+    "image": "pentacles_03.jpg",
+    "close": 108.4,
+    "date": "2026-12-18"
+   },
+   "USDRUB": {
+    "card": "Рыцарь Жезлов",
+    "reversed": false,
+    "polarity": 1,
+    "basis": "inertia",
+    "image": "wands_12.jpg",
+    "close": 83.54,
+    "date": "2026-12-18"
    }
-  },
-  "scored": true
+  }
  },
  "hits": 73,
  "total": 162,
