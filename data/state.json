@@ -1,38 +1,38 @@
 {
  "last": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "picks": {
    "IMOEX": {
-    "card": "Маг",
+    "card": "Суд",
     "reversed": false,
     "polarity": -1,
     "basis": "inertia",
-    "image": "major_01.jpg",
-    "close": 2176.04,
-    "date": "2026-12-18"
+    "image": "major_20.jpg",
+    "close": 2127.74,
+    "date": "2026-12-21"
    },
    "RGBI": {
-    "card": "Тройка Пентаклей",
+    "card": "Туз Мечей",
     "reversed": false,
-    "polarity": 1,
+    "polarity": -1,
     "basis": "card",
-    "image": "pentacles_03.jpg",
-    "close": 108.4,
-    "date": "2026-12-18"
+    "image": "swords_01.jpg",
+    "close": 107.42,
+    "date": "2026-12-21"
    },
    "USDRUB": {
-    "card": "Рыцарь Жезлов",
+    "card": "Четвёрка Пентаклей",
     "reversed": false,
-    "polarity": 1,
+    "polarity": -1,
     "basis": "inertia",
-    "image": "wands_12.jpg",
-    "close": 83.54,
-    "date": "2026-12-18"
+    "image": "pentacles_04.jpg",
+    "close": 83.1,
+    "date": "2026-12-21"
    }
   }
  },
- "hits": 73,
- "total": 162,
+ "hits": 74,
+ "total": 165,
  "history": [
   {
    "day": "2026-10-05",
@@ -2056,6 +2056,44 @@
      "pred_day": "2026-12-18",
      "from": "2026-12-17",
      "to": "2026-12-18"
+    }
+   }
+  },
+  {
+   "day": "2026-12-21",
+   "results": {
+    "IMOEX": {
+     "card": "Маг",
+     "reversed": false,
+     "image": "major_01.jpg",
+     "direction": -1,
+     "chg": -2.22,
+     "hit": true,
+     "pred_day": "2026-12-21",
+     "from": "2026-12-18",
+     "to": "2026-12-21"
+    },
+    "RGBI": {
+     "card": "Тройка Пентаклей",
+     "reversed": false,
+     "image": "pentacles_03.jpg",
+     "direction": 1,
+     "chg": -0.904,
+     "hit": false,
+     "pred_day": "2026-12-21",
+     "from": "2026-12-18",
+     "to": "2026-12-21"
+    },
+    "USDRUB": {
+     "card": "Рыцарь Жезлов",
+     "reversed": false,
+     "image": "wands_12.jpg",
+     "direction": 1,
+     "chg": -0.527,
+     "hit": false,
+     "pred_day": "2026-12-21",
+     "from": "2026-12-18",
+     "to": "2026-12-21"
     }
    }
   }
