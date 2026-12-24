@@ -1,38 +1,38 @@
 {
  "last": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "picks": {
    "IMOEX": {
+    "card": "Колесо Фортуны",
+    "reversed": false,
+    "polarity": 1,
+    "basis": "coin",
+    "image": "major_10.jpg",
+    "close": 2192.48,
+    "date": "2026-12-23"
+   },
+   "RGBI": {
     "card": "Башня",
     "reversed": false,
     "polarity": -1,
     "basis": "card",
     "image": "major_16.jpg",
-    "close": 2163.42,
-    "date": "2026-12-22"
-   },
-   "RGBI": {
-    "card": "Шестёрка Пентаклей",
-    "reversed": false,
-    "polarity": 1,
-    "basis": "card",
-    "image": "pentacles_06.jpg",
-    "close": 108.42,
-    "date": "2026-12-22"
+    "close": 109.06,
+    "date": "2026-12-23"
    },
    "USDRUB": {
-    "card": "Рыцарь Пентаклей",
+    "card": "Колесница",
     "reversed": false,
-    "polarity": -1,
+    "polarity": 1,
     "basis": "inertia",
-    "image": "pentacles_12.jpg",
-    "close": 82.35,
-    "date": "2026-12-22"
+    "image": "major_07.jpg",
+    "close": 82.48,
+    "date": "2026-12-23"
    }
   }
  },
- "hits": 75,
- "total": 168,
+ "hits": 76,
+ "total": 171,
  "history": [
   {
    "day": "2026-10-05",
@@ -2132,6 +2132,44 @@
      "pred_day": "2026-12-22",
      "from": "2026-12-21",
      "to": "2026-12-22"
+    }
+   }
+  },
+  {
+   "day": "2026-12-23",
+   "results": {
+    "IMOEX": {
+     "card": "Башня",
+     "reversed": false,
+     "image": "major_16.jpg",
+     "direction": -1,
+     "chg": 1.343,
+     "hit": false,
+     "pred_day": "2026-12-23",
+     "from": "2026-12-22",
+     "to": "2026-12-23"
+    },
+    "RGBI": {
+     "card": "Шестёрка Пентаклей",
+     "reversed": false,
+     "image": "pentacles_06.jpg",
+     "direction": 1,
+     "chg": 0.59,
+     "hit": true,
+     "pred_day": "2026-12-23",
+     "from": "2026-12-22",
+     "to": "2026-12-23"
+    },
+    "USDRUB": {
+     "card": "Рыцарь Пентаклей",
+     "reversed": false,
+     "image": "pentacles_12.jpg",
+     "direction": -1,
+     "chg": 0.158,
+     "hit": false,
+     "pred_day": "2026-12-23",
+     "from": "2026-12-22",
+     "to": "2026-12-23"
     }
    }
   }
